@@ -1,8 +1,8 @@
 version: 1.0.24
 files:
   - url: Mecho-POS-Setup.exe
-    sha512: 8jOL9tlBQCQF/pDVUTu6d5PShmoG7vJ64fGXkFC6oXsFZm4EFRGX9AQz/+sY5hNrSK53rP/cguKzE3teFnYa7w==
-    size: 91189255
+    sha512: DA92hmEXsAjkAsA1ap8XTHwZgu6+HRwGOFtqQIjDtOLFNI3cSO8Q94cDdShxT22hMEVE9mPwq+hRzR6e16FtJg==
+    size: 91789315
 path: Mecho-POS-Setup.exe
-sha512: 8jOL9tlBQCQF/pDVUTu6d5PShmoG7vJ64fGXkFC6oXsFZm4EFRGX9AQz/+sY5hNrSK53rP/cguKzE3teFnYa7w==
-releaseDate: '2026-12-21T03:55:24.887Z'
+sha512: DA92hmEXsAjkAsA1ap8XTHwZgu6+HRwGOFtqQIjDtOLFNI3cSO8Q94cDdShxT22hMEVE9mPwq+hRzR6e16FtJg==
+releaseDate: '2026-12-21T21:33:13.713Z'
